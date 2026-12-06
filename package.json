@@ -1,0 +1,24 @@
+{
+  "name": "dsh-server-sync",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "description": "把本客户端的 DSH 数据同步到自己的服务器：按 DSH 账号分组，冲突时停下来让你选保留哪边。",
+  "main": "./index.mjs",
+  "exports": {
+    ".": "./index.mjs",
+    "./client": "./client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.mjs",
+    "client.js",
+    "README.md"
+  ],
+  "dsh": {
+    "client": {
+      "platform": "web",
+      "inject": []
+    }
+  }
+}
