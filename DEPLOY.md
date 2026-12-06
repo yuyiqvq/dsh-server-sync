@@ -17,7 +17,7 @@ https://github.com/yuyiqvq/dsh-server-sync/releases/download/v1.2.0/dsh-server-s
 ```bash
 curl -LO https://github.com/yuyiqvq/dsh-server-sync/releases/download/v1.2.0/dsh-server-sync-1.2.0.tar.gz
 sha256sum -c <<'EOF'
-feba6cdec55585f45090b43ce6eafc7536b60e9db7eecb9e8ea83164541e9664  dsh-server-sync-1.2.0.tar.gz
+0cbff89dad718438c4cdefc295950ca55ebafbfe4595b69da34c974da05f2760  dsh-server-sync-1.2.0.tar.gz
 EOF
 ```
 
