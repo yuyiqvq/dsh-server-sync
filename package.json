@@ -1,0 +1,24 @@
+{
+  "name": "dsh-server-sync",
+  "version": "1.2.0",
+  "private": true,
+  "type": "module",
+  "description": "DSH 多端同步：日志合并、会话各留一份、单例冲突时问你保留哪边。",
+  "main": "./index.mjs",
+  "exports": {
+    ".": "./index.mjs",
+    "./client": "./client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.mjs",
+    "client.js",
+    "README.md"
+  ],
+  "dsh": {
+    "client": {
+      "platform": "web",
+      "inject": []
+    }
+  }
+}
